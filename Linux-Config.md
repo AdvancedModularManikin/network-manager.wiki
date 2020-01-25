@@ -1,5 +1,5 @@
 # Overview
-The Network Manager's primary role is to act as a network router for an AMM system. To do this, it uses [`dnsmasq`](http://www.thekelleys.org.uk/dnsmasq/doc.html) for DNS and DHCP, [`hostapd`](https://w1.fi/hostapd/) to provide wifi access, and [`nftables`](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page) for routing. For ease of installation (on AMM Linux), the `linux-config` directory contains an `etc` directory with all of the files required to configure these services.
+The Network Manager's primary role is to act as a network router for an AMM system. To do this, it uses [`dnsmasq`](http://www.thekelleys.org.uk/dnsmasq/doc.html) for DNS and DHCP, [`hostapd`](https://w1.fi/hostapd/) to provide wifi access, and [`nftables`](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page) for routing. For ease of installation (on AMM Linux), the [`linux-config`](https://github.com/AdvancedModularManikin/network-manager/tree/master/software/linux-config) directory contains an `etc` directory with all of the files required to configure these services.
 
 # Defaults
 On the whole, the default configuration of the AMM Network Manager is designed to provide access and security roughly akin to a consumer router & access point, albeit without a convenient GUI.
