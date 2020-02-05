@@ -3,7 +3,7 @@ The Advanced Modular Manikin Network Manager (AMM Network Manager) is an [IEEE 8
 
 Due to a lack of standardization in the marketplace, Type 1 (802.3af) and Type 2 (803.at) devices are often not compatible with other devices (even of the same type) due to inconsistencies in vendor implementation. Furthermore, Type 1 (802.3af) and Type 2 (803.at) devices are not forward compatible with IEEE 802.3bt (Type 3 and Type 4) devices.
 
-IEEE 802.3bt (and thus the AMM Network Manager) has been deliberately engineered in order to be backwards compatible with all the older standards and implementations of PoE. 
+IEEE 802.3bt (and thus the AMM Network Manager) has been deliberately engineered in order to be backwards compatible with all the older standards and implementations of PoE while adding higher power options and more advanced negotiation and monitoring features.
 
 # Power Over Ethernet Types & Compatibility
 
@@ -14,6 +14,8 @@ The AMM Network Manager is compatible with all of the following PoE Powered Devi
 The AMM Network Manager is a fully compliant Type 4 PSE and thus it supports maximum power delivery of up to 100W per port. This high power capability allows module creators maximum flexibility due to the substantial power budget available. This power is especially important for pumps, motors, advanced sensors, and other modules with integrated robotics or animatronics. The AMM Network Manager is also compatible with all other device types (Type 1, Type 2, and Type 3).
 
 Any implementation of the Network Manager shall be an 802.3bt Type 4 compliant system in order to guarantee compatibility and inter-operation with the broadest array of plug in modules from the largest variety of vendors. This feature is crucial to the versatility and adaptability of the AMM Standard. 
+
+Furthermore, the AMM Network Manager makes use of the advanced negotiation and power monitoring functionality afforded by IEEE 802.3bt hardware to enable safe operation of the AMM system. Each module utilizes the PoE standard to make a request for power allocation. The AMM Network Manager then calculates the total power budget of the system and utilizes IEEE 802.3bt to grant or deny various modules their power allocations. Furthermore, the AMM Network Manager continuously monitors the power consumed by each and every module and is able to issue warnings and if necessary cut off power to any malfunctioning modules. 
 
 # Higher Power Modules
 ## AMM Developers Kit & AMM Fluidics Manager
