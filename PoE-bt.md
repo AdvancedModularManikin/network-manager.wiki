@@ -1,7 +1,9 @@
 # Advanced Modular Manikin Network Manager Power over Ethernet
 The Advanced Modular Manikin Network Manager (AMM Network Manager) is an [IEEE 802.3bt](https://standards.ieee.org/standard/802_3bt-2018.html) compliant Power over Ethernet (PoE) Power Supply Equipment (PSE). IEEE 802.3bt PSE devices are known as Type 3 and Type 4 PSE devices. In order to support the broadest array of modules, the AMM Network Manager is also backwards compatible with earlier 802.3af (Type 1) and 802.3at (Type 2) devices. 
 
-Due to a lack of standardization in the marketplace, different vendors have varying implementations of the 802.3af and 802.3at specifications. The IEEE 802.3bt standard has been deliberately engineered in order to be backwards compatible with the older standards and implementations of PoE. Critically - older 802.3af and 803.at devices are often NOT compatible with other IEEE 802.3af and IEEE 802.2at devices. Older devices are also not forward compatible with IEEE 802.3bt devices. 
+Due to a lack of standardization in the marketplace, different vendors have varying implementations of the 802.3af and 802.3at specifications. The IEEE 802.3bt standard has been deliberately engineered in order to be backwards compatible with the older standards and implementations of PoE. 
+
+Critically, older 802.3af and 803.at devices are often NOT compatible with other IEEE 802.3af and IEEE 802.2at devices. Older devices are also not forward compatible with IEEE 802.3bt devices. 
 
 # Power Over Ethernet Types
 
