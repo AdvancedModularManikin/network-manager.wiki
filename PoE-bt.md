@@ -11,7 +11,7 @@ The AMM Network Manager is compatible with all of the following PoE Powered Devi
 
 ![PoE Comparison](https://raw.githubusercontent.com/AdvancedModularManikin/network-manager/master/PoE%20Comparison.png) _Source : https://community.fs.com/blog/poe-switch-types.html_
 
-The AMM Network Manager is a fully compliant Type 4 PSE and thus it supports maximum power delivery of up to 100W per port. This high power capability allows module creators maximum flexibility due to the substantial power budget available. This power is especially important for pumps, motors, advanced sensors, and other modules with integrated robotics or animatronics. The AMM Network Manager is also compatible with all other types (Type 1 , Type 2, and Type 3) of devices.
+The AMM Network Manager is a fully compliant Type 4 PSE and thus it supports maximum power delivery of up to 100W per port. This high power capability allows module creators maximum flexibility due to the substantial power budget available. This power is especially important for pumps, motors, advanced sensors, and other modules with integrated robotics or animatronics. The AMM Network Manager is also compatible with all other device types (Type 1 , Type 2, and Type 3).
 
 Any implementation of the Network Manager shall be an 802.3bt Type 4 compliant system in order to guarantee compatibility and inter-operation with the broadest array of plug in modules from the largest variety of vendors. This feature is crucial to the versatility and adaptability of the AMM Standard. 
 
