@@ -9,6 +9,9 @@ Due to a lack of standardization in the marketplace, different vendors implement
 
 The AMM Network Manager is able to support any and all of the above Power Over Ethernet Powered Devices (PD). 
 
+# Plug In Module Compatibility
+The AMM Network Manager is a fully compliant Type 4 PSE and thus it supports all other types of Power over Ethernet. Any implementation of the Network Manager **must** be an 802.3bt compliant system in order to guarantee compatibility and operation of the broadest array of plug in modules from a large variety of vendors.
+
 # Higher Power Modules
 ## AMM Developers Kit & AMM Fluidics Manager
 Critically, the AMM Network Manager must be an IEE 802.3bt Type 3 or Type 4 PSE in order to supply enough power to either AMM Fluidics System and/or the AMM Developers Kit (AMMDK). Use of a the AMM Fludics System, AMMDK, or any other high power modules will result in power supply failure at best and in many cases overheating and physical danger to the hardware and the user.
