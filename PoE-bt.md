@@ -17,7 +17,7 @@ The AMM Network Manager shall be an IEE 802.3bt Type 4 compliant system in order
 
 Furthermore, the AMM Network Manager makes use of the advanced negotiation and power monitoring functionality afforded by IEEE 802.3bt hardware to enable safe, reliable, and fault tolerant operation of the AMM system. 
 
-Each module utilizes the PoE standard to make a request for it's individual power allocation. The AMM Network Manager then calculates the total power budget of the system and utilizes IEEE 802.3bt to grant or deny various modules their power allocations. Furthermore, the AMM Network Manager utilizes the IEEE 802.3bt hardware to continuously monitor the power consumed by each and every module. The AMM Network Manager is able to issue warnings and if necessary cut off power to any malfunctioning modules. 
+Each module utilizes the PoE standard to make a request for it's individual power allocation. The AMM Network Manager then calculates the total power budget of the system and utilizes the PoE standard to grant or deny various modules their power allocations. Furthermore, the AMM Network Manager utilizes the IEEE 802.3bt hardware to continuously monitor the power consumed by each and every module. The AMM Network Manager is able to issue warnings and if necessary cut off power to any malfunctioning modules. 
 
 # Higher Power Modules
 ## AMM Developers Kit & AMM Fluidics Manager
