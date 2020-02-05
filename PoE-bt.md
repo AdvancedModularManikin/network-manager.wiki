@@ -5,11 +5,12 @@ Due to a lack of standardization in the marketplace, different vendors have vary
 
 Critically - Type 1 (802.3af) and Type 2 (803.at) devices are often not compatible with other devices (even of the same type) due to inconsistencies in vendor implementation. Furthermore, Type 1 (802.3af) and Type 2 (803.at) devices are not forward compatible with IEEE 802.3bt (Type 3 and Type 4) devices
 
-# Power Over Ethernet Types
+# Power Over Ethernet Types & Compatibility
+
+The AMM Network Manager is compatible with all of the following PoE Powered Devices (PD). 
 
 ![PoE Comparison](https://raw.githubusercontent.com/AdvancedModularManikin/network-manager/master/PoE%20Comparison.png) _Source : https://community.fs.com/blog/poe-switch-types.html_
 
-The AMM Network Manager is able to support any and all of the above Power Over Ethernet Powered Devices (PD). 
 
 # Plug In Module Compatibility
 The AMM Network Manager is a fully compliant Type 4 PSE and thus it supports all other types of Power over Ethernet. Any implementation of the Network Manager **must** be an 802.3bt compliant system in order to guarantee compatibility and operation of the broadest array of plug in modules from a large variety of vendors.
