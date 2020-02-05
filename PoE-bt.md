@@ -1,9 +1,14 @@
 # Advanced Modular Manikin Network Manager Power over Ethernet
 The Advanced Modular Manikin Network Manager (AMM Network Manager) is an [IEEE 802.3bt](https://standards.ieee.org/standard/802_3bt-2018.html) compliant Power over Ethernet (PoE) Power Supply Equipment (PSE). IEEE 802.3bt PSE devices are known as Type 3 and Type 4 PSE devices. In order to support the broadest array of modules, the AMM Network Manager must also be backwards compatible with earlier 802.3af (Type 1) and 802.3at (Type 2) devices. 
 
-Due to a lack of standardization in the marketplace, different vendors implemented have varying implementations of the 802.3af and 802.3at specifications. The AMM Network Manager has been deliberately engineered in order to maximize compatibility with all devices.
+Due to a lack of standardization in the marketplace, different vendors implemented have varying implementations of the 802.3af and 802.3at specifications. The IEEE 802.3bt standard has been deliberately engineered in order to be backwards compatible with the older standards and implementations of PoE. Critically - older 802.3af and 803.at devices are often NOT compatible with other IEEE 802.3af and IEEE 802.2at devices. Older devices are also not forward compatible with IEEE 802.3bt devices. 
 
 # Power Over Ethernet Types
 
 ![PoE Comparison](https://raw.githubusercontent.com/AdvancedModularManikin/network-manager/master/PoE%20Comparison.png) _Source : https://community.fs.com/blog/poe-switch-types.html_
+
+The AMM Network Manager is able to support any and all of the above Power Over Ethernet Powered Devices (PD). 
+
+# AMM Developers Kit and AMM Fluidics Manager
+Critically, the AMM Network Manager must be an IEE 802.3bt Type 3 or Type 4 PSE in order to supply enough power to either AMM Fluidics System and/or the AMM Developers Kit (AMMDK). Use of a the AMM Fludics System, AMMDK, or any other high power modules will result in power supply failure at best and in many cases overheating and physical danger to the hardware and the user.
 
