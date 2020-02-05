@@ -3,7 +3,7 @@ The Advanced Modular Manikin Network Manager (AMM Network Manager) is an [IEEE 8
 
 Due to a lack of standardization in the marketplace, different vendors have varying implementations of the 802.3af and 802.3at specifications. The IEEE 802.3bt standard has been deliberately engineered in order to be backwards compatible with the older standards and implementations of PoE. 
 
-Critically, older 802.3af and 803.at devices are often NOT compatible with other IEEE 802.3af and IEEE 802.2at devices. Older devices are also not forward compatible with IEEE 802.3bt devices. 
+**Critically, older 802.3af and 803.at devices are often not compatible with other IEEE 802.3af and IEEE 802.2at devices. Older devices Type 1 (802.3af) and Type 2 (803.at) are also not forward compatible with IEEE 802.3bt (Type 3 and Type 4) devices. **
 
 # Power Over Ethernet Types
 
