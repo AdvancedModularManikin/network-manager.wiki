@@ -20,7 +20,7 @@ Furthermore, the AMM Network Manager makes use of the advanced negotiation and p
 Each module utilizes the PoE standard to make a request for it's individual power allocation. The AMM Network Manager then calculates the total power budget of the system and utilizes the PoE standard to grant or deny various modules their power allocations. Furthermore, the AMM Network Manager utilizes the IEEE 802.3bt hardware to continuously monitor the power consumed by each and every module. The AMM Network Manager is able to issue warnings and if necessary cut off power to any malfunctioning modules in order to protect the hardware and the user from fault conditions.
 
 # Higher Power Modules
-## AMM Developers Kit & AMM Fluidics Manager
+## AMM Developers Kit & AMM Fluid Manager
 The reference implementation of the [AMM Fluid System](https://github.com/AdvancedModularManikin/fluid-manager), developed using the [AMMDK](https://github.com/AdvancedModularManikin/development-kit), utilizes IEEE 802.3bt to draw sufficient power to drive a pneumatic pump used to pressurize the system. With previous versions of the PoE standard, this would not be possible.
 
-Use of the AMM Fludics System, AMMDK, or any other high power modules with non IEEE 802.3bt PSE devices will result in faulty operation caused by power supply failure and power supply sequencing issues. Using a high powered module with a non IEEE 802.3bt PSE also poses physical danger to the hardware and the user due to faults resulting from overcurrent and overheating.
+Use of the AMMDK, or any other AMMDK-derived modules, such as the AMM Fluid Manager, with non IEEE 802.3bt PSE devices will result in faulty operation caused by power supply failure and power supply sequencing issues. Using a high powered module with a non IEEE 802.3bt PSE also poses physical danger to the hardware and the user due to faults resulting from overcurrent and overheating.
