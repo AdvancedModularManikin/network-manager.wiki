@@ -11,7 +11,7 @@ The AMM Network Manager is compatible with all of the following PoE Powered Devi
 
 ![PoE Comparison](https://raw.githubusercontent.com/AdvancedModularManikin/network-manager/master/PoE%20Comparison.png) _Source : https://community.fs.com/blog/poe-switch-types.html_
 
-The AMM Network Manager is a fully compliant Type 4 PSE and thus it supports maximum power delivery of up to 100W per port. This high power capability allows module creators maximum flexibility by providing every module with a  substantial power budget. This high power is especially important for pumps, motors, advanced sensors, and other modules with integrated robotics or animatronics. The AMM Network Manager is also backwards compatible with all other device types (Type 1, Type 2, and Type 3).
+The reference implementation AMM Network Manager described in this repository is a fully compliant Type 4 PSE and thus it supports maximum power delivery of up to 100W per port. This high power capability allows module creators maximum flexibility by providing every module with a  substantial power budget. This high power is especially important for pumps, motors, advanced sensors, and other modules with integrated robotics or animatronics. The AMM Network Manager is also backwards compatible with all other device types (Type 1, Type 2, and Type 3).
 
 The AMM Network Manager shall be an IEE 802.3bt Type 4 compliant system in order to guarantee compatibility and inter-operation with the broadest array of plug in modules from the largest variety of vendors. This feature is crucial to the versatility and adaptability of the AMM Standard. 
 
@@ -24,4 +24,3 @@ Each module utilizes the PoE standard to make a request for it's individual powe
 The AMM Network Manager must be an IEEE 802.3bt PSE in order to supply enough power to either AMM Fluidics System and/or the AMM Developers Kit (AMMDK). 
 
 Use of the AMM Fludics System, AMMDK, or any other high power modules with non IEEE 802.3bt PSE devices will result in faulty operation caused by power supply failure and power supply sequencing issues. Using a high powered module with a non IEEE 802.3bt PSE also poses physical danger to the hardware and the user due to faults resulting from overcurrent and overheating.
-
