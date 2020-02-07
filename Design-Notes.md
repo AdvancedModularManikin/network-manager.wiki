@@ -11,3 +11,7 @@ While USB can provide both high data transmission rates as well as sufficient po
 ### CAN Bus
 
 The use of a CAN bus and dedicated power transmission lines was also investigated. It was determined that a CAN bus would be a poor fit for the desired high-level architecture of AMM as a whole. A core concept of AMM is that the data being transmitted between modules be at an abstraction level that makes sense to medical practitioners. This should facilitate better module design because the semantic understanding of module behavior can be more easily evaluated by examining data transmissions. Because of this, inter-Module data transmissions are fairly verbose, and, in some cases, far exceed the data transmission rates of a CAN bus.
+
+### Rare / Proprietary Solutions
+
+Because a core tenet of AMM is to make the standard as open as possible, along with a desire to reduce the barrier of entry to new Module creators, vendor-specific solutions were not considered. Furthermore, extremely niche solutions as well as solutions without widely-available components were also dismissed.
