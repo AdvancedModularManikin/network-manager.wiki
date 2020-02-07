@@ -21,6 +21,6 @@ Each module utilizes the PoE standard to make a request for it's individual powe
 
 # Higher Power Modules
 ## AMM Developers Kit & AMM Fluidics Manager
-The AMM Network Manager must be an IEEE 802.3bt PSE in order to supply enough power to either AMM Fluidics System and/or the AMM Developers Kit (AMMDK). 
+The reference implementation of the [AMM Fluid System](https://github.com/AdvancedModularManikin/fluid-manager), developed using the [AMMDK](https://github.com/AdvancedModularManikin/development-kit), utilizes IEEE 802.3bt to draw sufficient power to drive a pneumatic pump used to pressurize the system. With previous versions of the PoE standard, this would not be possible.
 
 Use of the AMM Fludics System, AMMDK, or any other high power modules with non IEEE 802.3bt PSE devices will result in faulty operation caused by power supply failure and power supply sequencing issues. Using a high powered module with a non IEEE 802.3bt PSE also poses physical danger to the hardware and the user due to faults resulting from overcurrent and overheating.
